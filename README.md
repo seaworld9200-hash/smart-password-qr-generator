@@ -31,10 +31,3 @@ A simple, fast, and 100% offline-ready web tool to generate strong custom passwo
 3. It will open directly in your web browser (Chrome, Edge, Firefox, etc.) and is ready to use!
 
 ---
-
-## 💖 Support This Project
-If you find this tool helpful and would like to support my work, you can send a tip or donation via **Skrill**:
-
-- **Skrill Email:** `seaworld9200@gmail.com
-
-Thank you for your support! ⭐
